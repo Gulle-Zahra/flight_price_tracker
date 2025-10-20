@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+motor
+pymongo
+scikit-learn
+rank-bm25
+numpy
